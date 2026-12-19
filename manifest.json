@@ -1,0 +1,10 @@
+{
+  "name": "NEON BREAKER",
+  "short_name": "NEON BREAKER",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070914",
+  "theme_color": "#070914",
+  "icons": []
+}
